@@ -96,6 +96,24 @@ details.s>summary::-webkit-details-marker{display:none}
 .faq p{padding:0 0 18px;color:var(--gris)}
 footer{background:var(--navy);color:#fff;margin-top:80px;padding:30px 0;font-size:12px}
 @media(max-width:860px){.hero,.sim,.contrats,.quand,.etapes,.gestion,.conseil,.risques,.atouts{grid-template-columns:1fr}.menu{display:none}.hero h1{font-size:30px}h2.c{font-size:26px}}
+.finder{background:var(--bleu);padding:30px 34px;margin-bottom:30px}
+.finder .q{margin:0 0 18px}.finder .q b{display:block;font-family:Raleway;margin-bottom:8px}
+.ch{display:inline-block;border:2px solid var(--navy);border-radius:999px;padding:7px 18px;margin:0 8px 8px 0;font-size:13px;font-weight:700;cursor:pointer;background:#fff}
+.ch.on{background:var(--navy);color:#fff}
+.finder .res{border-top:1px solid var(--trait);padding-top:16px;font-family:Raleway;font-weight:700;font-size:18px}.finder .res span{color:var(--or)}
+.ct.sel{outline:3px solid var(--or)}
+.rdt{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rdt>div{background:var(--bleu);padding:26px}
+.rdt .ctn{font-size:12px;text-transform:uppercase;letter-spacing:.3px;color:var(--gris)}
+.rdt h3{font-size:19px;margin:4px 0 16px}
+.rdt .box{background:#fff;padding:20px 22px}.rdt .tx{font-family:Raleway;font-weight:700;font-size:34px}
+.rdt .n1{font-size:13px;color:var(--gris);margin-top:8px;border-top:1px solid var(--trait);padding-top:8px}
+.rdt a{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--navy)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo>div{background:var(--bleu);padding:30px}.duo h3{font-size:22px}.duo h4{font-family:Raleway;font-size:16px;margin:4px 0 10px;color:#2d5f93}
+.duo .ico{width:44px;height:44px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+.duo ul{list-style:none;padding:0}.duo li{padding-left:26px;position:relative;margin:10px 0;font-size:14px}.duo li:before{content:"→";position:absolute;left:0;color:var(--or);font-weight:700}
+.duo .mini{text-align:left;margin-top:12px}
 </style>
 </head>
 <body class="on">
@@ -117,21 +135,30 @@ footer{background:var(--navy);color:#fff;margin-top:80px;padding:30px 0;font-siz
 </div>
 <div class="atouts"><div><strong>0 € de frais d'entrée</strong><span>et de frais sur versement, sur nos trois contrats</span></div><div><strong>3,00 % net en 2025</strong><span>sur les fonds en euros Netissima et Suravenir Opportunités 2</span></div><div><strong>Près de 500 supports</strong><span>en unités de compte sur Altaprofits Vie</span></div><div><strong>100 % en ligne</strong><span>avec des conseillers en gestion de patrimoine</span></div></div>
 
+<h2 class="c" id="trouver">Trouvez le contrat d'assurance vie qui vous convient <span class="st nv">Nouveau bloc</span></h2>
+<div class="finder n">
+<div class="q" data-k="m"><b>Combien souhaitez-vous verser à l'ouverture ?</b><span class="ch" data-v="1">Moins de 300 €</span><span class="ch on" data-v="2">De 300 à 1 000 €</span><span class="ch" data-v="3">Plus de 1 000 €</span></div>
+<div class="q" data-k="g"><b>Comment voulez-vous gérer votre contrat ?</b><span class="ch on" data-v="l">Je gère moi-même</span><span class="ch" data-v="p">Je délègue à des experts</span><span class="ch" data-v="t">Je veux aussi investir en actions en direct</span></div>
+<div class="q" data-k="o"><b>Votre priorité ?</b><span class="ch on" data-v="f">Des frais réduits</span><span class="ch" data-v="c">Le choix de supports</span><span class="ch" data-v="a">Démarrer petit</span></div>
+<div class="res">Notre suggestion : <span id="fres"></span></div>
+</div>
 <h2 class="c">Les points forts de nos principaux contrats d'assurance vie <span class="st ex">Existant</span></h2>
 <div class="contrats">
-<div class="ct"><h3>Altaprofits Vie</h3><div class="acc">Le contrat haut de gamme aux<b>frais les plus avantageux</b></div><div class="bx"><span>Jusqu'à 1 000 € offerts*</span><span>Boost sur le fonds euros**</span></div><ul><li><b>Rendement du fonds en euros Netissima en 2025 : 3,00 % net</b></li><li>Près de <b>500 supports</b> en unités de compte (actions, OPCVM, ETF, SCPI…)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : à partir de <b>0,45 %</b></li><li><b>12 profils</b> de gestion pilotée avec <b>Lazard Frères Gestion</b> et <b>Generali Wealth Solutions</b></li><li>Accessible dès <b>300 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
-<div class="ct"><h3>Digital Vie Prime</h3><div class="acc">Le contrat le plus<b>accessible</b></div><div class="bx"><span>Boost sur le fonds euros***</span></div><ul><li><b>Rendement du fonds euros Suravenir Opportunités 2 en 2025 : 3,00 % net</b></li><li>Plus de <b>370 supports</b> (dont 19 supports immobiliers et 90 fonds labellisés ISR)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : <b>0,60 %</b></li><li><b>4 profils</b> de gestion pilotée dont deux 100 % ETF : <b>Lazard Frères Gestion</b> et <b>Amundi Asset Management</b></li><li>Accessible dès <b>100 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
-<div class="ct"><h3>Titres@Vie</h3><div class="acc">Pour investir en<b>Titres Vifs</b></div><div class="bx">&nbsp;</div><ul><li><b>Rendement du fonds en euros en 2025 : entre 1,90 % et 3,45 %</b> selon la part en unités de compte</li><li>Plus de <b>400 supports</b> en unités de compte (dont 153 Titres Vifs)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : <b>0,60 %</b></li><li>La possibilité de <b>combiner gestion libre et pilotée</b> au sein d'un même contrat</li><li>Accessible dès <b>1 000 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
+<div class="ct" id="c-av"><h3>Altaprofits Vie</h3><div class="acc">Le contrat haut de gamme aux<b>frais les plus avantageux</b></div><div class="bx"><span>Jusqu'à 1 000 € offerts*</span><span>Boost sur le fonds euros**</span></div><ul><li><b>Rendement du fonds en euros Netissima en 2025 : 3,00 % net</b></li><li>Près de <b>500 supports</b> en unités de compte (actions, OPCVM, ETF, SCPI…)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : à partir de <b>0,45 %</b></li><li><b>12 profils</b> de gestion pilotée avec <b>Lazard Frères Gestion</b> et <b>Generali Wealth Solutions</b></li><li>Accessible dès <b>300 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
+<div class="ct" id="c-dv"><h3>Digital Vie Prime</h3><div class="acc">Le contrat le plus<b>accessible</b></div><div class="bx"><span>Boost sur le fonds euros***</span></div><ul><li><b>Rendement du fonds euros Suravenir Opportunités 2 en 2025 : 3,00 % net</b></li><li>Plus de <b>370 supports</b> (dont 19 supports immobiliers et 90 fonds labellisés ISR)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : <b>0,60 %</b></li><li><b>4 profils</b> de gestion pilotée dont deux 100 % ETF : <b>Lazard Frères Gestion</b> et <b>Amundi Asset Management</b></li><li>Accessible dès <b>100 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
+<div class="ct" id="c-tv"><h3>Titres@Vie</h3><div class="acc">Pour investir en<b>Titres Vifs</b></div><div class="bx">&nbsp;</div><ul><li><b>Rendement du fonds en euros en 2025 : entre 1,90 % et 3,45 %</b> selon la part en unités de compte</li><li>Plus de <b>400 supports</b> en unités de compte (dont 153 Titres Vifs)</li><li><b>Frais de gestion</b> annuels sur les unités de compte : <b>0,60 %</b></li><li>La possibilité de <b>combiner gestion libre et pilotée</b> au sein d'un même contrat</li><li>Accessible dès <b>1 000 €</b> à l'ouverture</li></ul><a class="pill o" href="#">Découvrir le contrat</a></div>
 </div>
 <div class="lux"><span>Vous souhaitez bénéficier du cadre d'investissement du Luxembourg ?<br>Profitez des atouts du contrat d'assurance vie <b>AltaLux Vie</b>.</span><a class="pill o" href="#">Découvrir le contrat</a></div>
 <p class="mini">Les performances des fonds en euros sont nettes de frais de gestion, hors prélèvements sociaux et fiscaux. Les performances passées ne préjugent pas des performances futures et ne sont pas constantes dans le temps.</p>
 
-<h2 class="c">Rendements 2025 des fonds en euros de nos contrats <span class="st re">À renforcer</span></h2>
-<div class="n"><table class="t"><tr><th>Contrat</th><th>Fonds en euros</th><th>Rendement net 2025</th><th>Ouverture</th><th>Frais d'entrée</th></tr>
-<tr><td>Altaprofits Vie</td><td>Netissima</td><td>3,00 %</td><td>dès 300 €</td><td>0 €</td></tr>
-<tr><td>Digital Vie Prime</td><td>Suravenir Opportunités 2</td><td>3,00 %</td><td>dès 100 €</td><td>0 €</td></tr>
-<tr><td>Titres@Vie</td><td>Fonds en euros</td><td>de 1,90 % à 3,45 % selon la part en UC</td><td>dès 1 000 €</td><td>0 €</td></tr></table>
-<p class="mini">Taux nets de frais de gestion, hors prélèvements sociaux et fiscaux. Les performances passées ne préjugent pas des performances futures.</p></div>
+<h2 class="c">Rendements des fonds en euros Altaprofits en 2025 et en 2024 <span class="st re">À renforcer</span></h2>
+<div class="n"><p style="text-align:center;margin-bottom:26px">Les fonds en euros sont des supports logés dans votre assurance vie. Votre capital y est garanti par l'assureur, hors frais de gestion. Comparer le taux de l'année avec celui de l'année précédente montre la régularité du fonds.</p></div>
+<div class="rdt"><div><div class="ctn">Altaprofits Vie</div><h3>Netissima</h3><div class="box"><div class="tx">+ 3,00 %</div>net en 2025<div class="n1">En 2024 : <b>[à compléter par Altaprofits]</b></div></div><a href="#">› En savoir plus</a></div><div><div class="ctn">Digital Vie Prime</div><h3>Suravenir Opportunités 2</h3><div class="box"><div class="tx">+ 3,00 %</div>net en 2025<div class="n1">En 2024 : <b>[à compléter par Altaprofits]</b></div></div><a href="#">› En savoir plus</a></div><div><div class="ctn">Titres@Vie</div><h3>Fonds en euros</h3><div class="box"><div class="tx">1,90 à 3,45 %</div>net en 2025 selon la part en UC<div class="n1">En 2024 : <b>[à compléter par Altaprofits]</b></div></div><a href="#">› En savoir plus</a></div></div>
+<p class="mini">Taux nets de frais de gestion, hors prélèvements sociaux et fiscaux. Les performances passées ne préjugent pas des performances futures.</p>
+
+<h2 class="c">Assurance vie : les différents types de supports d'investissement <span class="st nv">Nouveau bloc</span></h2>
+<div class="n"><p style="text-align:center;margin-bottom:26px">L'assurance vie est une enveloppe : son rendement dépend des supports que vous choisissez à l'intérieur. Deux grandes familles cohabitent, les fonds en euros et les unités de compte.</p></div>
+<div class="duo"><div><h3>Fonds en euros</h3><h4>La sécurité au premier plan</h4><p>Gérés par l'assureur et investis principalement en obligations, ils garantissent votre capital et les intérêts acquis chaque année. Chez Altaprofits : Netissima et Suravenir Opportunités 2.</p></div><div><h3>Unités de compte</h3><h4>Le potentiel d'une performance plus élevée</h4><p>Actions, OPCVM, ETF, SCPI, titres vifs : près de 500 supports sur Altaprofits Vie pour diversifier votre épargne. Leur valeur suit les marchés, avec un risque de perte en capital, et se choisit selon votre profil de risque.</p></div></div>
 
 <h2 class="c" id="simulateur">Simulateur d'assurance vie : estimez votre épargne <span class="st nv">Nouveau bloc</span></h2>
 <div class="sim">
@@ -140,7 +167,7 @@ footer{background:var(--navy);color:#fff;margin-top:80px;padding:30px 0;font-siz
 <div class="f"><label>Versement mensuel <span id="o2"></span></label><input type="range" id="i2" min="0" max="3000" step="25" value="200"></div>
 <div class="f"><label>Durée <span id="o3"></span></label><input type="range" id="i3" min="1" max="40" value="15"></div>
 <div class="f"><label>Part en unités de compte <span id="o4"></span></label><input type="range" id="i4" min="0" max="100" step="5" value="40"></div></div>
-<div class="out"><div class="k">Capital estimé</div><div class="v" id="cap"></div><div class="l" id="ver"></div><div class="l" id="gain"></div><div class="l" id="reco"></div><a class="pill" href="#">Voir le contrat adapté</a><small>Calcul indicatif, hors fiscalité et prélèvements sociaux. Hypothèses : fonds en euros 3,00 % net par an, unités de compte 5 % par an. Les unités de compte présentent un risque de perte en capital.</small></div>
+<div class="out"><div class="k">Capital estimé</div><div class="v" id="cap"></div><div class="l" id="ver"></div><div class="l" id="gain"></div><a class="pill" href="#trouver">Trouver mon contrat</a><small>Calcul indicatif, hors fiscalité et prélèvements sociaux. Hypothèses : fonds en euros 3,00 % net par an, unités de compte 5 % par an. Les unités de compte présentent un risque de perte en capital.</small></div>
 </div>
 
 <h2 class="c">Quand souscrire une assurance vie ? <span class="st nv">Nouveau bloc</span></h2>
@@ -151,7 +178,8 @@ footer{background:var(--navy);color:#fff;margin-top:80px;padding:30px 0;font-siz
 <div class="etapes"><div><div class="e">Étape 1</div><h3>Choisissez votre contrat</h3><p>Comparez Altaprofits Vie, Digital Vie Prime et Titres@Vie selon votre montant, vos frais et vos supports.</p></div><div><div class="e">Étape 2</div><h3>Renseignez votre profil et vos justificatifs</h3><p>Questionnaire de profil de risque, pièce d'identité et justificatif de domicile, en ligne.</p></div><div><div class="e">Étape 3</div><h3>Signez et effectuez votre premier versement</h3><p>Signature électronique, versement par prélèvement ou virement : votre contrat est ouvert.</p></div></div>
 
 <h2 class="c">Gestion libre ou gestion pilotée ? <span class="st re">À renforcer</span></h2>
-<div class="gestion"><div><h3>La gestion libre</h3><p>Vous choisissez vous-même vos supports et vos arbitrages, parmi près de 500 unités de compte selon le contrat.</p></div><div><h3>La gestion pilotée</h3><p>Vous confiez les arbitrages à des professionnels, avec 12 profils de gestion pilotée sur Altaprofits Vie (Lazard Frères Gestion, Generali Wealth Solutions). Sur Titres@Vie, vous pouvez combiner les deux modes dans un même contrat.</p></div></div>
+<div class="duo"><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#002146" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Gestion libre</h3><p><b>Gérez votre contrat en toute autonomie depuis votre espace client.</b> Choisissez vos supports parmi près de 500 unités de compte et ajustez votre allocation à tout moment. Nos conseillers restent disponibles si besoin.</p></div>
+<div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#002146" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Gestion pilotée</h3><p><b>Déléguez la gestion financière de votre contrat à des experts.</b></p><ul><li>12 profils sur Altaprofits Vie avec Lazard Frères Gestion et Generali Wealth Solutions.</li><li>4 profils sur Digital Vie Prime, dont deux 100 % ETF avec Amundi Asset Management.</li><li>Sur Titres@Vie, combinez gestion libre et pilotée dans un même contrat.</li></ul><p class="mini">Frais de gestion pilotée à préciser par Altaprofits.</p></div></div>
 
 <h2 class="c">Une assurance vie pour vos enfants <span class="st nv">Nouveau bloc</span></h2>
 <div class="n"><p style="text-align:center">Un contrat peut être ouvert au nom d'un enfant mineur par ses représentants légaux. Il prend date fiscalement dès l'ouverture : à sa majorité, le contrat aura déjà plusieurs années d'antériorité.</p></div>
@@ -168,11 +196,6 @@ footer{background:var(--navy);color:#fff;margin-top:80px;padding:30px 0;font-siz
 <h3>Un contrat d'épargne accessible à tous</h3>
 <p>Le montant investi n'est pas plafonné, à la différence des produits d'épargne réglementés, et vous pouvez détenir plusieurs contrats à votre nom. Vous décidez librement du montant et de la fréquence de vos versements.</p>
 <div class="savoir"><b>Le saviez-vous ?</b>Contrairement à une idée reçue, vous pouvez disposer des sommes investies à tout moment, par un rachat ou une demande d'avance.</div>
-</div></details>
-<details class="s"><summary>Quels sont les supports d'investissement d'un contrat d'assurance vie ?</summary><div class="corps">
-<h3>Les fonds en euros</h3><p>Ils garantissent votre capital : l'assureur s'engage à vous rembourser les primes nettes versées augmentées des intérêts capitalisés. Ils sont investis principalement en obligations.</p>
-<h3>Les supports en unités de compte (UC)</h3><p>OPCVM, ETF, fonds immobiliers, actions : ils dynamisent votre épargne. L'assureur ne s'engage que sur le nombre d'unités de compte, pas sur leur valeur, qui suit les marchés. Vous vous exposez à un risque de perte en capital.</p>
-<h3>Les supports euro-croissance et croissance</h3><p>Intermédiaires entre les deux, ils proposent une garantie du capital différée, acquise au terme d'une durée minimale de 8 ans.</p>
 </div></details>
 <details class="s"><summary>Quels sont les avantages fiscaux de l'assurance vie ?</summary><div class="corps">
 <h3>La fiscalité en cas de rachat</h3><p>Seuls les gains sont imposés, au moment du rachat. Pour les primes versées depuis le 27 septembre 2017 : prélèvements sociaux de 17,2 % et impôt sur le revenu de 12,8 % avant 8 ans, 7,5 % après 8 ans jusqu'à 150 000 € de primes versées. Après 8 ans, un abattement annuel de 4 600 € s'applique (9 200 € pour un couple soumis à imposition commune).</p>
@@ -211,9 +234,16 @@ function c(){const a=+$('i1').value,m=+$('i2').value,y=+$('i3').value,u=+$('i4')
 const cap=a*Math.pow(1+r,y)+m*(Math.pow(1+rm,n)-1)/rm,v=a+m*n;
 $('o1').textContent=e(a);$('o2').textContent=e(m);$('o3').textContent=y+' ans';$('o4').textContent=Math.round(u*100)+' %';
 $('cap').textContent=e(cap);$('ver').textContent='Versements cumulés : '+e(v);$('gain').textContent='Gains estimés : '+e(cap-v);
-$('reco').textContent='Contrat suggéré : '+(a<300?'Digital Vie Prime':(u>=.6&&a>=1000?'Titres@Vie':'Altaprofits Vie'));}
+}
 ['i1','i2','i3','i4'].forEach(i=>$(i).addEventListener('input',c));c();
 $('tg').addEventListener('change',x=>document.body.classList.toggle('on',x.target.checked));
+</script>
+<script>
+const st={m:'2',g:'l',o:'f'};
+function fr(){let k='av';if(st.g=='t')k='tv';else if(st.m=='1'||st.o=='a')k='dv';
+const nm={av:'Altaprofits Vie, le contrat aux frais les plus avantageux',dv:'Digital Vie Prime, accessible dès 100 €',tv:'Titres@Vie, pour investir en titres vifs'};
+document.getElementById('fres').textContent=nm[k];document.querySelectorAll('.ct').forEach(x=>x.classList.toggle('sel',x.id=='c-'+k));}
+document.querySelectorAll('.finder .q').forEach(q=>q.querySelectorAll('.ch').forEach(c=>c.onclick=()=>{q.querySelectorAll('.ch').forEach(x=>x.classList.remove('on'));c.classList.add('on');st[q.dataset.k]=c.dataset.v;fr();}));fr();
 </script>
 </body>
 </html>
