@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maquette page assurance vie, proposition datashake</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002146;--cta:#ff6442;--bg:#E8F2FA;--txt:#1d2b3a;--mut:#5b6b7c;--line:#d6e3ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',sans-serif;color:var(--txt);background:#fff;line-height:1.55}
+h1,h2,h3{font-family:Raleway,sans-serif;color:var(--navy);line-height:1.2}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.bandeau{background:#101010;color:#fff;font-size:13px;padding:8px 0;position:sticky;top:0;z-index:20}
+.bandeau .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bandeau label{cursor:pointer;display:flex;gap:8px;align-items:center}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:32px;height:68px}
+.logo{font-family:Raleway;font-weight:800;font-size:24px;color:var(--navy)}
+nav a{color:var(--navy);text-decoration:none;margin-right:22px;font-weight:600;font-size:15px}
+nav a.on{color:var(--cta)}
+.btn{display:inline-block;border-radius:6px;padding:12px 22px;font-weight:600;text-decoration:none;font-size:15px;border:2px solid var(--cta);cursor:pointer}
+.btn.p{background:var(--cta);color:#fff}.btn.s{color:var(--cta);background:#fff}
+header .btn{margin-left:auto;padding:8px 18px}
+.hero{background:var(--navy);color:#fff;padding:56px 0}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:40px;margin-bottom:14px}
+.hero p{opacity:.9;margin-bottom:24px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.bref{background:#fff;color:var(--txt);border-radius:8px;padding:24px}
+.bref h3{font-size:18px;margin-bottom:12px}
+.bref li{list-style:none;padding:6px 0 6px 26px;position:relative;font-size:15px}
+.bref li:before{content:"";position:absolute;left:0;top:12px;width:12px;height:12px;border-radius:50%;background:var(--cta)}
+section.b{padding:56px 0;position:relative}
+section.b:nth-of-type(even){background:var(--bg)}
+section.b h2{font-size:28px;margin-bottom:24px}
+.tag{display:none;position:absolute;top:18px;right:24px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:4px;font-family:'Open Sans'}
+.show .tag{display:inline-block}
+.t-new{background:#101010;color:#fff}.t-ren{background:#fff;color:#101010;border:1.5px solid #101010}.t-ex{background:#F3EDE8;color:#101010}
+.hero .tag{top:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}.card .k{color:var(--cta);font-weight:600;margin-bottom:10px}
+.card ul{margin:0 0 16px 18px;font-size:14px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}
+th{background:var(--navy);color:#fff;text-align:left;padding:14px;font-size:14px}
+td{padding:14px;border-bottom:1px solid var(--line);font-size:15px}
+td.r{font-weight:700;color:var(--navy)}
+.note{font-size:12px;color:var(--mut);margin-top:12px}
+.sim{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;background:#fff;border-radius:8px;padding:32px;border:1px solid var(--line)}
+.f{margin-bottom:20px}.f label{display:flex;justify-content:space-between;font-weight:600;font-size:14px;margin-bottom:6px}
+.f output{color:var(--navy)}
+input[type=range]{width:100%;accent-color:var(--cta)}
+.res{background:var(--navy);color:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;justify-content:center}
+.res .big{font-family:Raleway;font-size:40px;font-weight:800;margin:6px 0}
+.res .d{font-size:14px;opacity:.85;margin-bottom:4px}
+.res .btn{margin-top:18px;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:#fff;border-radius:8px;padding:24px;border-top:4px solid var(--cta)}
+.step .n{font-family:Raleway;font-weight:800;font-size:28px;color:var(--cta)}
+.step h3{font-size:18px;margin:6px 0}
+.step p{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.risk div{background:#fff;border-left:4px solid var(--navy);padding:14px 16px;border-radius:4px;font-size:15px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+.faq summary{padding:16px 20px;font-weight:600;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary:after{content:"+";color:var(--cta);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"−"}
+.faq p{padding:0 20px 18px;font-size:15px;color:var(--mut)}
+footer{background:var(--navy);color:#fff;font-size:12px;padding:28px 0;opacity:.95}
+@media(max-width:800px){.hero .wrap,.sim,.two,.cards,.steps,.risk{grid-template-columns:1fr}.hero h1{font-size:30px}nav{display:none}}
+</style>
+</head>
+<body class="show">
+<div class="bandeau"><div class="wrap"><span>Maquette de travail datashake pour la page assurance vie d'altaprofits.com. Non contractuelle, chiffres à valider par Altaprofits.</span><label><input type="checkbox" id="tg" checked> Afficher le statut des blocs</label></div></div>
+<header class="site"><div class="wrap"><span class="logo">altaprofits</span><nav><a class="on" href="#">Assurance vie</a><a href="#">PER</a><a href="#">SCPI</a><a href="#">Guides</a></nav><a class="btn p" href="#simulateur">Ouvrir</a></div></header>
+
+<section class="hero" style="position:relative"><span class="tag t-new">Nouveau bloc : en bref</span><div class="wrap">
+<div><h1>Assurance vie 2026 : comparez et choisissez le contrat adapté à votre épargne</h1><p>Des frais réduits, l'expertise humaine à vos côtés.</p><div class="ctas"><a class="btn p" href="#simulateur">Démarrer mon projet</a><a class="btn s" href="#faq">Prendre rendez-vous</a></div></div>
+<div class="bref"><h3>L'assurance vie en bref</h3><ul><li>Épargne souple, disponible à tout moment</li><li>Fonds en euros garanti et unités de compte</li><li>Abattement de 4 600 € sur les gains après 8 ans</li><li>152 500 € par bénéficiaire avant 70 ans</li><li>Sans frais d'entrée, dès 100 €</li></ul></div>
+</div></section>
+
+<section class="b"><span class="tag t-ex">Existant</span><div class="wrap"><h2>Les points forts de nos contrats</h2><div class="cards">
+<div class="card"><h3>Altaprofits Vie</h3><div class="k">Netissima : 3,00 % net en 2025</div><ul><li>Près de 500 unités de compte</li><li>Dès 300 €</li></ul><a class="btn s" href="#">Découvrir</a></div>
+<div class="card"><h3>Digital Vie Prime</h3><div class="k">Suravenir Opp. 2 : 3,00 % net</div><ul><li>Plus de 370 supports</li><li>Dès 100 €</li></ul><a class="btn s" href="#">Découvrir</a></div>
+<div class="card"><h3>Titres@Vie</h3><div class="k">1,90 % à 3,45 % net</div><ul><li>153 titres vifs</li><li>Dès 1 000 €</li></ul><a class="btn s" href="#">Découvrir</a></div>
+</div></div></section>
+
+<section class="b"><span class="tag t-ren">À renforcer</span><div class="wrap"><h2>Rendements 2025 des fonds en euros</h2>
+<table><tr><th>Contrat</th><th>Fonds en euros</th><th>Rendement net 2025</th><th>Ouverture</th></tr>
+<tr><td>Altaprofits Vie</td><td>Netissima</td><td class="r">3,00 %</td><td>dès 300 €</td></tr>
+<tr><td>Digital Vie Prime</td><td>Suravenir Opportunités 2</td><td class="r">3,00 %</td><td>dès 100 €</td></tr>
+<tr><td>Titres@Vie</td><td>Fonds en euros</td><td class="r">1,90 % à 3,45 %</td><td>dès 1 000 €</td></tr></table>
+<p class="note">Rendements nets de frais de gestion, hors prélèvements sociaux. Les performances passées ne préjugent pas des performances futures.</p></div></section>
+
+<section class="b" id="simulateur"><span class="tag t-new">Nouveau bloc</span><div class="wrap"><h2>Simulateur d'assurance vie</h2><div class="sim">
+<div>
+<div class="f"><label>Versement initial <output id="o1">10 000 €</output></label><input type="range" id="i1" min="100" max="200000" step="100" value="10000"></div>
+<div class="f"><label>Versement mensuel <output id="o2">200 €</output></label><input type="range" id="i2" min="0" max="3000" step="10" value="200"></div>
+<div class="f"><label>Durée <output id="o3">15 ans</output></label><input type="range" id="i3" min="1" max="40" step="1" value="15"></div>
+<div class="f"><label>Part en unités de compte <output id="o4">40 %</output></label><input type="range" id="i4" min="0" max="100" step="5" value="40"></div>
+</div>
+<div class="res"><div class="d">Capital estimé</div><div class="big" id="cap">0 €</div><div class="d" id="ver"></div><div class="d" id="gain"></div><a class="btn p" href="#">Voir le contrat adapté</a><p class="note" style="color:#fff;opacity:.75">Calcul en direct, à titre indicatif. Hypothèses : fonds en euros 3,00 % net par an, unités de compte 5 % par an, non garanties. Le capital investi en unités de compte n'est pas garanti.</p></div>
+</div></div></section>
+
+<section class="b"><span class="tag t-new">Nouveau bloc</span><div class="wrap"><h2>Quand souscrire une assurance vie ?</h2><div class="steps">
+<div class="step"><div class="n">1</div><h3>Le plus tôt possible</h3><p>L'antériorité fiscale démarre au premier versement.</p></div>
+<div class="step"><div class="n">2</div><h3>Après une rentrée d'argent</h3><p>Prime, héritage, vente : placer un capital disponible.</p></div>
+<div class="step"><div class="n">3</div><h3>Avant 70 ans</h3><p>152 500 € transmis hors droits par bénéficiaire.</p></div>
+</div></div></section>
+
+<section class="b"><span class="tag t-ren">À renforcer</span><div class="wrap"><h2>Ouvrir votre contrat en ligne en 3 étapes</h2><div class="steps">
+<div class="step"><div class="n">Étape 1</div><h3>Choisissez votre contrat</h3><p>Comparez frais, supports et rendements.</p></div>
+<div class="step"><div class="n">Étape 2</div><h3>Profil et justificatifs</h3><p>Questionnaire et pièces, en ligne.</p></div>
+<div class="step"><div class="n">Étape 3</div><h3>Signez et versez</h3><p>Signature électronique, contrat ouvert.</p></div>
+</div></div></section>
+
+<section class="b"><span class="tag t-ren">À renforcer</span><div class="wrap"><h2>Gestion libre ou gestion pilotée ?</h2><div class="two">
+<div class="card"><h3>Gestion libre</h3><p>Vous choisissez vos supports et vos arbitrages parmi près de 500 unités de compte.</p></div>
+<div class="card"><h3>Gestion pilotée</h3><p>12 profils avec Lazard Frères Gestion et Generali Wealth Solutions. Les deux modes sont combinables sur Titres@Vie.</p></div>
+</div></div></section>
+
+<section class="b"><span class="tag t-ren">À renforcer</span><div class="wrap"><h2>Les risques de l'assurance vie</h2><div class="risk">
+<div>Capital non garanti sur les unités de compte</div><div>Rendement du fonds en euros variable chaque année</div><div>Frais de gestion annuels sur l'encours</div><div>Gains imposés sans abattement avant 8 ans</div>
+</div></div></section>
+
+<section class="b faq" id="faq"><span class="tag t-new">Nouveau bloc</span><div class="wrap"><h2>Questions fréquentes</h2>
+<details><summary>Quel est l'intérêt d'avoir une assurance vie ?</summary><p>Elle combine une épargne disponible à tout moment, un fonds en euros garanti et des unités de compte, une fiscalité allégée après 8 ans et une transmission hors droits jusqu'à 152 500 € par bénéficiaire pour les versements faits avant 70 ans.</p></details>
+<details><summary>Quels sont les inconvénients d'une assurance vie ?</summary><p>Le capital placé en unités de compte n'est pas garanti, le rendement du fonds en euros varie chaque année, des frais de gestion s'appliquent sur l'encours et les gains retirés avant 8 ans ne bénéficient pas de l'abattement.</p></details>
+<details><summary>Qui touche l'assurance vie en cas de décès ?</summary><p>Les bénéficiaires désignés dans la clause bénéficiaire du contrat. Une clause bien rédigée est essentielle pour que le capital aille aux bonnes personnes.</p></details>
+<details><summary>Puis-je récupérer l'argent de mon assurance vie ?</summary><p>Oui, par un rachat partiel ou total, à tout moment. Seuls les gains compris dans le rachat sont imposés.</p></details>
+</div></section>
+
+<footer><div class="wrap">Maquette de travail réalisée par datashake. Contenus et chiffres repris d'altaprofits.com, à valider par Altaprofits avant toute mise en ligne.</div></footer>
+<script>
+const f=n=>Math.round(n).toLocaleString('fr-FR')+' €';
+const I=id=>document.getElementById(id);
+function calc(){const v0=+I('i1').value,m=+I('i2').value,y=+I('i3').value,uc=+I('i4').value/100;
+const r=(1-uc)*0.03+uc*0.05,rm=Math.pow(1+r,1/12)-1,n=y*12;
+const cap=v0*Math.pow(1+r,y)+(rm>0?m*(Math.pow(1+rm,n)-1)/rm:m*n),ver=v0+m*n;
+I('o1').textContent=f(v0);I('o2').textContent=f(m);I('o3').textContent=y+' ans';I('o4').textContent=Math.round(uc*100)+' %';
+I('cap').textContent=f(cap);I('ver').textContent='Versements cumulés : '+f(ver);I('gain').textContent='Gains estimés : '+f(cap-ver);}
+['i1','i2','i3','i4'].forEach(i=>I(i).addEventListener('input',calc));calc();
+I('tg').addEventListener('change',e=>document.body.classList.toggle('show',e.target.checked));
+</script>
+</body>
+</html>
